@@ -335,6 +335,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/stripe" height="14"/> [Stripe](https://github.com/stripe/agent-toolkit/tree/main)<sup><sup>⭐</sup></sup> - Allows you to integrate with Stripe APIs
 - <img src="https://pub.pbkrs.com/files/202211/TNosrY77nCxm6rtU/logo-without-title.svg" height="14"/> [LongPort OpenAPI](https://github.com/longportapp/openapi/tree/main/mcp)<sup><sup>⭐</sup></sup> - Provides real-time stock market data, provides AI access analysis and trading capabilities through MCP.
 - <img src="https://zbd.gg/favicon.ico" height="14"/> [ZBD](https://github.com/zebedeeio/zbd-payments-typescript-sdk/tree/main/packages/mcp-server)<sup><sup>⭐</sup></sup> - Interact with ZBD's payment processing APIs for instant global payments with Bitcoin and Lightning Network
+- <img src="https://api.carbon-cashmere.de/static/x402-icon.svg" height="14"/> [Carbon & Cashmere](https://github.com/CarbonCashmere/x402-mcp) - 30 curated crypto market intelligence tools (from 177 paid endpoints) ranked by real settlement velocity. Bitcoin whales, on-chain pulse, Kaspa mining economics, ML signals, MANTIS realized accuracy, Bittensor derivatives. x402 USDC micropayments — pay-per-call from buyer wallet, $0.003-$1.00 per call. Install via `npx @carbon-cashmere/x402-mcp`.
 
 <br />
 
